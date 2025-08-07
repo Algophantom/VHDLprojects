@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Aug  7 23:21:53 2025
+# Process ID         : 12620
+# Current directory  : D:/Studymaterial/SEM2/Advanced digital design/full_adder/full_adder.runs/synth_1
+# Command line       : vivado.exe -log fourbitadder.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fourbitadder.tcl
+# Log file           : D:/Studymaterial/SEM2/Advanced digital design/full_adder/full_adder.runs/synth_1/fourbitadder.vds
+# Journal file       : D:/Studymaterial/SEM2/Advanced digital design/full_adder/full_adder.runs/synth_1\vivado.jou
+# Running On         : unniandthara
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16804 MB
+# Swap memory        : 7516 MB
+# Total Virtual      : 24321 MB
+# Available Virtual  : 8541 MB
+#-----------------------------------------------------------
+source fourbitadder.tcl -notrace
